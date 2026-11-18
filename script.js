@@ -4,4 +4,3 @@
 // in developer section to view
 
 // document.write("Hello JS using document.write()")
-document.write("<h1>Hello JS using document.write()</h1>")
