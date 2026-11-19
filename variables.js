@@ -1,5 +1,6 @@
 var data; //declaration
 data = "anu" //assignment
+
 var name ="Abhi"
 console.log(name);
 
