@@ -1,5 +1,6 @@
 // Primitive Data Types
 
+
 // const name ="Ammu"
 // console.log(typeof name);
 // let b='anu'
@@ -32,6 +33,7 @@
 
 
 // Non-Primitive
+
 // const user={
 //     name:"anu",
 //     age:20,
@@ -59,11 +61,41 @@
 
 // func_name(arguments)  //fucntion call
 
-function greet(){
-    console.log("Morning");
+// function greet(){
+//     console.log("Morning");
+    
+// }
+// greet()
+
+
+// function scope
+function g(){
+    var x=10
+    console.log(x);
     
 }
-greet()
+
+
+function print(){
+    var x=10
+    console.log(x);
+    
+}
+print()
+
+// block scope
+function num(){
+    if(true){
+        let y=20
+        console.log(y);
+        
+    }
+            // console.log(y);  error
+            // var is functional scope variable defined inside a
+            //  function cant be called out side that function
+
+}
+num()
 
 
 
