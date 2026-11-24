@@ -13,5 +13,18 @@
 // let h= "10.23"
 // document.write(h.toPrecision(10));
 
-let d= "100"
-document.write(d.toString(10));
+// let d= "100"
+// document.write(d.toString(10));
+
+// let v ="hello"
+// document.write(isNaN(v));
+
+
+// let v =12
+// document.write(Number.isInteger(v));
+
+let v =12
+document.write(Number.isInteger(v));
+
+// isfinite()
+// valueOf()
