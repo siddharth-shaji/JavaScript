@@ -42,36 +42,48 @@
 //         console.log("Invalid day");      
 // }
 
-let mark =88
-switch (true) {
-    case mark>=90:
-        console.log("Grade A+");
+// let mark =88
+// switch (true) {
+//     case mark>=90:
+//         console.log("Grade A+");
         
-        break;
-    case mark>=80:
-        console.log("Grade A");
+//         break;
+//     case mark>=80:
+//         console.log("Grade A");
         
-        break;
+//         break;
 
-    default:
-        console.log("failed");
-        
-}
+//     default:
+//         console.log("failed");       
+// }
 
 
 // nested if syntax & code 
-let userName ="admin"
-let password ="123"
+// let userName ="admin"
+// let password ="123"
 
-if (userName=="admin") {
-    if (password==="1234") {
-        console.log("login Sucessfull");
+// if (userName=="admin") {
+//     if (password==="1234") {
+//         console.log("login Sucessfull");
         
-    }else{
-    console.log("wrong password");
-    }
+//     }else{
+//     console.log("wrong password");
+//     }
     
-} else {
-    console.log("Wrong username");
+// } else {
+//     console.log("Wrong username");
     
-}
+// }
+
+
+// Ternary operator
+
+// syntax --  condition ? expression1 : expression2
+
+// let age=18
+// let result = (age>=18) ? "adult" : "minor"
+// console.log(result);
+
+let age=10
+let result = (age>18)? "abc" : (age>=20)? "cde":"zeniter"
+console.log(result);
