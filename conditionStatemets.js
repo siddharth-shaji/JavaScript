@@ -88,6 +88,10 @@
 // let result = (age>18)? "abc" : (age>=20)? "cde":"zeniter"
 // console.log(result);
 
-let x =10
-let result = (x>0)? "Positive no" : (x<0)? "Negative no": "Zero"
+// let x =10
+// let result = (x>0)? "Positive no" : (x<0)? "Negative no": "Zero"
+// console.log(result);
+
+let Q ="IF the cart value is 1000 or more"
+let result  =(Q)? "Shipping Free" : "Charge is 100"
 console.log(result);
