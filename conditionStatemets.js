@@ -84,6 +84,10 @@
 // let result = (age>=18) ? "adult" : "minor"
 // console.log(result);
 
-let age=10
-let result = (age>18)? "abc" : (age>=20)? "cde":"zeniter"
+// let age=10
+// let result = (age>18)? "abc" : (age>=20)? "cde":"zeniter"
+// console.log(result);
+
+let x =10
+let result = (x>0)? "Positive no" : (x<0)? "Negative no": "Zero"
 console.log(result);
