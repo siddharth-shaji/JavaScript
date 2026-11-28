@@ -1,0 +1,8 @@
+// to print  5 *'s'
+
+for (i=1; i<=3; i++){
+    for(j=1; j<=2; j++){
+        console.log('*');
+        
+    }
+}
