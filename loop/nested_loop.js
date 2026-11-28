@@ -9,11 +9,27 @@
 
 
 // piramid star
-for(i=1; i<=5; i++){
-    let row= ""
-    for(j=1; j<=i; j++){
-        row += "*"
-    }
-    console.log(row);
+// for(i=1; i<=5; i++){
+//     let row= ""
+//     for(j=1; j<=i; j++){
+//         row += "*"
+//     }
+//     console.log(row);
     
-}
+// }
+
+// reverse pirimid
+for()
+
+
+
+// piramid 123
+
+// for (i=1; i<=5; i++){
+//     let num =''
+//     for(j=1; j<=i; j++){   
+//         num +=j
+//     }
+//     console.log(num);
+    
+// }
