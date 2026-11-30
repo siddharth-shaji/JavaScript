@@ -103,10 +103,15 @@
 // let result =(t%5==0) ? "It is divisible by 5" : " No it is not"
 // console.log(result);
 
-let p= "ks"
-console.log("Check  password length is at least 8");
-let result =(p.length>=8) ? "password is valid" : "No it is not"
+// let p= "ks"
+// console.log("Check  password length is at least 8");
+// let result =(p.length>=8) ? "password is valid" : "No it is not"
+// console.log(result);
+
+let a=1
+let result=(a<=12) ? "morning" : "afternoon"
 console.log(result);
+
 
 
 
