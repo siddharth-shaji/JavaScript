@@ -108,9 +108,9 @@
 // let result =(p.length>=8) ? "password is valid" : "No it is not"
 // console.log(result);
 
-let a=1
-let result=(a<=12) ? "morning" : "afternoon"
-console.log(result);
+// let a=1
+// let result=(a<=12) ? "morning" : "afternoon"
+// console.log(result);
 
 
 
