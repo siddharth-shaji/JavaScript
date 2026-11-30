@@ -9,18 +9,25 @@
     
 // }
 
-
+// 5 multiplication talbe
 // for (i=1; i<=10; i++){
 //     // console.log(5*i);
 //     console.log(`5*${i}=${5*i}`);
     
 // }
 
-
-for (let i=2; i<=20; i++){
-    if(i%2==0){
-        console.log(i);
+// even numbers print 2 to 20
+// for (let i=2; i<=20; i++){
+//     if(i%2==0){
+//         console.log(i);
         
-    }
-}
+//     }
+// }
+
+let s="hello"
+let r=""
+
+
+
+
 
