@@ -92,6 +92,15 @@
 // let result = (x>0)? "Positive no" : (x<0)? "Negative no": "Zero"
 // console.log(result);
 
-let Q ="IF the cart value is 1000 or more"
-let result  =(Q)? "Shipping Free" : "Charge is 100"
+
+
+// let Q ="IF the cart value is 1000 or more"
+// let result  =(Q)? "Shipping Free" : "Charge is 100"
+// console.log(result);
+
+let t=10
+console.log("check whether a number is divisible by 5");
+let result =(t%5==0) ? "It is divisible by 5" : " No it is not"
 console.log(result);
+
+
