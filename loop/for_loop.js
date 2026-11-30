@@ -29,16 +29,16 @@
 
 
 // even numbers form 1 to 20
-// for (let a=1; a<=20; a++){
-//     if (a%2==0){
-//         console.log(`${a}even numbers`);
+for (let a=1; a<=20; a++){
+    if (a%2==0){
+        console.log(`${a}even numbers`);
         
-//     }
-//     if (a%2!=0){
-//         console.log(`${a}odd numbers`);
+    }
+    else{
+        console.log(`${a}odd numbers`);
         
-//     }
-// }
+    }
+}
 
 
 
