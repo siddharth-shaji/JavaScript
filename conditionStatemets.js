@@ -98,9 +98,16 @@
 // let result  =(Q)? "Shipping Free" : "Charge is 100"
 // console.log(result);
 
-let t=10
-console.log("check whether a number is divisible by 5");
-let result =(t%5==0) ? "It is divisible by 5" : " No it is not"
+// let t=10
+// console.log("check whether a number is divisible by 5");
+// let result =(t%5==0) ? "It is divisible by 5" : " No it is not"
+// console.log(result);
+
+let p= "ks"
+console.log("Check  password length is at least 8");
+let result =(p.length>=8) ? "password is valid" : "No it is not"
 console.log(result);
+
+
 
 
