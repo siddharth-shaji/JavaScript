@@ -24,8 +24,18 @@
 //     }
 // }
 
-let s="hello"
-let r=""
+// let s="hello"
+// let r=""
+
+
+// even numbers form 1 to 20
+for (let a=1; a<=20; a++){
+    if (a%2==0){
+        console.log(a);
+        
+    }
+}
+
 
 
 
