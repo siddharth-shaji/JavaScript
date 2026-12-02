@@ -2,11 +2,19 @@
 //     //code
 // }
 
-function greet(name) {
-    console.log(name);
-    
+// function greet(name) {
+//     console.log(name);
+// }
+// function User(calling) {
+//     calling("anu")
+// }
+// User(greet)
+
+
+function double(x){
+    return x*2
 }
-function User(calling) {
-    calling("anu")
+function applyOperation(x,operation) {
+    return operation(x)
 }
-User(greet)
+console.log(applyOperation(5,double));
