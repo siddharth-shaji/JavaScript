@@ -10,14 +10,11 @@
 
 // let a=9 , b=4
 // if(a>b){
-//     console.log( ` a is greater`);
-    
+//     console.log( ` a is greater`); 
 // }else if(a==b){
-//     console.log( `both are equal `);
-    
+//     console.log( `both are equal `);  
 // }else{
-//     console.log("b is greater");
-    
+//     console.log("b is greater"); 
 // }
 
 // >35 hot
