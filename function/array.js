@@ -22,9 +22,11 @@
 
 
 //map
-// const nums=[1,2,3,4]
-// console.log(nums);
-// const doubleNum= nums.map(num=>num*2)
+const nums=[1,2,3,4]
+console.log(nums);
+const doubleNum= nums.map(num=>num*2)
+console.log(doubleNum);
+
 
 //filter
 // const nums=[1,2,3,4,5]
@@ -50,7 +52,7 @@
 // console.log(allEven);
 
 //even
-const nums=[1,2,3,4]
-const sum = nums.reduce((a,b)=>a+b)
-console.log(sum);
+// const nums=[1,2,3,4]
+// const sum = nums.reduce((a,b)=>a+b)
+// console.log(sum);
 
