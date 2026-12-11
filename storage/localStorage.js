@@ -30,16 +30,21 @@
 
 //sessionStorage
 
-function saveData(){
-    sessionStorage.setItem("name", "Ajith")
-   sessionStorage.setItem("age", 67)
-   sessionStorage.setItem("place", "sadf")
-}
-saveData()
+// function saveData(){
+//     sessionStorage.setItem("name", "Ajith")
+//    sessionStorage.setItem("age", 67)
+//    sessionStorage.setItem("place", "sadf")
+// }
+// saveData()
 
-function getData(){
-    let name = sessionStorage.getItem("name")
-    let age = sessionStorage.getItem("age")
-    let place = sessionStorage.getItem("place")
-}
-getData()
+// function getData(){
+//     let name = sessionStorage.getItem("name")
+//     let age = sessionStorage.getItem("age")
+//     let place = sessionStorage.getItem("place")
+// }
+// getData()
+
+
+document.cookie= "name =Ajith ";
+console.log(document.cookie);
+

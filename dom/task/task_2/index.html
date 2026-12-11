@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="dom\task\task_1\task_2\index.js"></script>
+    <style>
+        .container{
+            margin: auto;
+            margin-top: 40px;
+            background-color: black;
+            height: 400px;
+            width: 400px;
+        }
+        .f_div{
+            width:400px;
+            height:50px;
+            margin:auto;
+            gap:10px;
+            display: flex;
+            margin-top: 20px;
+        }
+        .c-div{
+            width:100px;
+            height:100px;
+            border-radius: 12px;
+            cursor:pointer
+        }
+        .one{
+            background-color: blueviolet;
+        }
+        .tow{
+            background-color: rgb(208, 255, 0);
+        }
+        .three{
+            background-color: rgb(0, 255, 89);
+        }
+        .four{
+            background-color: rgb(255, 0, 0);
+        }
+    </style>
+</head>
+<body>
+    <div class="container"></div>
+
+    <div class="f_div">
+        <div class="c-div one" onmouseover="changeColor('blueviolet')"></div>
+        <div class="c-div tow" onmouseover="changeColor('rgb(208, 255, 0)')"></div>
+        <div class="c-div three " onmouseover="changeColor('rgb(0, 255, 89)')"></div>
+        <div class="c-div four" onmouseover="changeColor(' rgb(255, 0, 0)')" ></div>
+    </div>
+</body>
+</html>
