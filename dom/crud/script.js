@@ -62,7 +62,21 @@ function editStudent(index) {
     editIndex.value=index
 }
 
-function deleteStudent(index){
-    students.splice(index,1)
-    displayData()
+//delete
+
+// function deleteStudent(index){
+//     students.splice(index,1)
+//     displayData()
+// }
+
+//delete confirmation with alter
+function deleteStudent(index) {
+    let result= confirm("want to delete or not")
+    if (result==true) {
+        students.splice(index,1)
+        displayData()
+        alert("student dlelted sucess")
+    } else {
+        alert("delete cancell")
+    }
 }
