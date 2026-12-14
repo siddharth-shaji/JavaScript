@@ -5,6 +5,7 @@ let table= document.getElementById('studentTable')
 let editIndex= document.getElementById('editIndex')
 
 
+//Data adding
 form.addEventListener("submit",function(e){
 
      e.preventDefault();
@@ -28,6 +29,7 @@ form.addEventListener("submit",function(e){
      displayData()
 })
 
+//display part
 function displayData() {
     table.innerHTML = ""
       students.forEach((s,index)=>{
@@ -49,6 +51,7 @@ function displayData() {
       })
 }
 
+//edit part
 function editStudent(index) {
     const s=students[index]
     document.getElementById('name').value= s.name
