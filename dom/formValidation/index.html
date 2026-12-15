@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <form action="#" class="contact-form" id="form">
+        <input type="text" class="form-input" placeholder="Your name" id="name">
+        <span class="error" id="nameerror"></span>
+
+        <input type="text" class="form-input" placeholder="Your email" id="email">
+        <span class="error" id="emailerror"></span>
+
+        <input type="file" class="form-input"  id="file">
+        <span class="error" id="resumeerr"></span>
+
+        <textarea  placeholder="Your message" class="form-input" id="tarea"></textarea>
+        <input type="submit" value="Register" class="button submit-button" id="contact_submit">
+    </form>
+
+    <script>
+        document.getElementById("form").addEventListener("submit", function(event){
+
+            event.preventDefault()
+
+            var username =document.getElementById("name").value.trim();
+            var email =document.getElementById("email").value.trim();
+            var file =document.getElementById("file")
+
+            var usernameError =document.getElementById("nameerror")
+            var emailError =document.getElementById("emailerror")
+            var resumeerr =document.getElementById("resumeerr")
+            
+            usernameError.textContent=""
+            emailError.textContent=""
+            resumeerr.textContent=""
+
+
+            var isValid =true;
+            //user validation
+            if (username==="") {
+                usernameError.textContent="Must have a username"
+                isValid=false;
+            }
+            //emai. validation
+            var emailPattern =/^[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}$/;
+
+            if (email==="") {
+                emailError.textContent="Email requred";
+                isValid=false;
+            } else if(!emailPattern.test(email)){
+                emailError.textContent="invalid email format"
+                isValid=false;
+            }
+            if(file.files.length===0){
+                resumeerr.textContent="Must have a re"
+                isValid=false;
+            }
+            if (!isValid) {
+                return;
+            }
+            alert("Form submitted sucess")
+
+            document.getElementById("form").reset();
+        });
+    </script>
+</body>
+</html>
