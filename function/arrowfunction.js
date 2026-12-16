@@ -23,7 +23,7 @@ console.log(sum(20,60));
 
 // 3. example 
 let fun1 =()=> "hello"
-let text = fun1()
+let text = fun1()         //also called IIEF -- Immediatly Invoked Fucntion Expression
 console.log(text);
 
 let fun2 =(a,b)=> a+b
