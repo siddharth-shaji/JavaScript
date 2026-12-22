@@ -11,7 +11,12 @@ async function fetchdata() {
 
             userCard.innerHTML = `
             <h2>${user.name}</h2>
-            <p>${user.email } </p >
+            <p> ID: ${user.id } </p >
+            <p> Email: ${user.email } </p >
+            <p> Phone: ${user.phone } </p >
+            <p > City:${user.address.city } </p >
+            <p> Website: ${user.website } </p >
+
                     `
             div.appendChild(userCard)
         })
