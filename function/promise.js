@@ -6,6 +6,9 @@
 // .catch()  //for reject
 
 
+// synchronus operation preventing 
+
+
 let myPromise = new Promise((resolve,reject)=>{
     let sucess=true
     setTimeout(()=>{
