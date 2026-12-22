@@ -9,9 +9,9 @@ async function fetchdata() {
         data.forEach((user) => {
             const userCard = document.createElement('div')
 
-            userCard.innerhtml = `
-            <h2> ${user.name}</h2>
-            < p > ${ user.email } </p >
+            userCard.innerHTML = `
+            <h2>${user.name}</h2>
+            <p>${user.email } </p >
                     `
             div.appendChild(userCard)
         })
