@@ -22,7 +22,6 @@ async function fetchdata() {
         })
     }catch(err){
     console.log(err);
-    }
-    
+    }  
 }
 fetchdata()
