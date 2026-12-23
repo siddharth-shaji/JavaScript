@@ -1,6 +1,6 @@
 function checkEvenOdd(num) 
 {
-    if (num/2==0) {
+    if (num%2==0) {
         console.log("Number is even");
         
     }else{
@@ -9,4 +9,4 @@ function checkEvenOdd(num)
     }    
 }
 
-checkEvenOdd(50)
+checkEvenOdd(2)
