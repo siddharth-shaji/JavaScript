@@ -25,13 +25,13 @@ body {
     transition: 0.3s;
 }
 #users div h2 {
-    color: #700b1c;
+    color: rgb(46, 27, 27);
     margin-bottom: 10px;
 }
 
 #users div p {
     margin-bottom: 10px;
-    color: #444;
+    color: #713535;
     font-size: 14px;
 }
 
