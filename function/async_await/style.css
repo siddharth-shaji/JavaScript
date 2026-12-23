@@ -21,3 +21,7 @@ body {
     box-shadow: 2px rgb(159, 155, 155);
     transition: 0.3s;
 }
+#users div h2 {
+    color: #700b1c;
+    margin-bottom: 10px;
+}
