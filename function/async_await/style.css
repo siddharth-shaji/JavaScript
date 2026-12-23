@@ -8,3 +8,16 @@ body {
     background-color:whitesmoke;
     padding: 30px;
 }
+#users {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+#users div {
+    background-color: white;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    padding: 20px;
+    box-shadow: 2px rgb(159, 155, 155);
+    transition: 0.3s;
+}
