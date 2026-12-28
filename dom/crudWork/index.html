@@ -4,17 +4,44 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <form action="">
-        <label for="">Student ID</label>
+    <form id="studentForm">
+
         <input type="text" placeholder="Student ID">
 
-        <label for="">Student Name</label>
         <input type="text" placeholder="Student Name">
 
-        <label for="">Email</label>
         <input type="email" placeholder="Email">
+
+        <select name="" id="">
+            <option value="">--select--</option>
+            <option value="">python</option>
+            <option value="">Data Analytics</option>
+            <option value="">Web Development</option>
+            <option value="">Java</option>
+        </select>
+
+        <input type="number" placeholder="Age">
+        <input type="number" placeholder="Phone">
+        <button>Add</button>
     </form>
+
+    <table>
+        <thead>
+            <tr>
+                <td>Id</td>
+                <td>Name</td>
+                <td>Email</td>
+                <td>Cource</td>
+                <td>Age</td>
+                <td>Phone number</td>
+            </tr>
+        </thead>
+        <tbody id="studentTable"></tbody>
+    </table>
+
+    <script src="script.js"></script>
 </body>
 </html>
