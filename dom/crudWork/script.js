@@ -19,15 +19,23 @@ form.addEventListener("submit",function (a) {
 
     const students={id,name,email,cource,age,phone};
 
-    student.push(students);
+    if(editIndex.value===""){
+        student.push(students);
+    }else{
+        student[editIndex.value]=students;
+        editIndex.value="";
+    }
+
+    // student.push(students);
 
     localStorage.setItem('students',JSON.stringify(student));
 
     form.reset();
 
     displayData();
-})
+});
 
+// display
 function displayData() {
     table.innerHTML="";
 
@@ -51,3 +59,33 @@ function displayData() {
         `;
     });
 }
+
+// edit
+
+function editStudent(index) {
+    const s=student[index]
+    document.getElementById('id').value=s.id
+    document.getElementById('name').value=s.name
+    document.getElementById('email').value=s.email
+    document.getElementById('cource').value=s.cource
+    document.getElementById('age').value=s.age
+    document.getElementById('phone').value=s.phone
+
+    editIndex.value=index;
+}
+
+//  delete
+
+function deleteStudent(index) {
+    let result=confirm("want to delte or not")
+    if(result==true){
+        student.splice(index,1);
+
+        localStorage.setItem('students', JSON.stringify(student));
+        displayData();
+        alert("deleted completly")
+    }
+    
+}
+
+displayData();
