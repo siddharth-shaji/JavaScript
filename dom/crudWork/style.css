@@ -1,6 +1,23 @@
-form{
-    display: flex;
-    gap: 10px;
-    margin-bottom: 20px;
-    justify-content: center;
+form {
+    border: 2px solid black;
+    padding: 20px;
+    border-radius: 10px;
+    width: 400px;
+    margin: auto;
+}
+table {
+    margin: 30px auto;      
+    border-collapse: collapse; 
+    width: 80%;
+    text-align: center;
+    border-radius: 30px;
+}
+
+th, td {
+    border: 1px solid black; 
+    padding: 12px;
+}
+
+thead {
+    background-color: rgb(152, 215, 246);
 }
